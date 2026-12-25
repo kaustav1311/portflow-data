@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:39:35.958Z",
+  "generated_at": "2026-12-25T22:45:50.146Z",
   "source": "kucoin-klines",
   "timeframes": [
     "15m",
@@ -52,75 +52,75 @@
       "symbol": "NIL",
       "name": "Nillion",
       "image": "https://coin-images.coingecko.com/coins/images/39082/large/nillion.jpg",
-      "price": 0.03491,
+      "price": 0.03529,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 24.62,
-          "rsi_prev1": 25.31,
-          "rsi_prev2": 25.31,
-          "rsi_direction": "FALLING",
-          "ema_stack": "BEARISH",
-          "atr": 0.000096,
-          "atr_pct": 0.28,
-          "vol_ratio": 0.07,
-          "state": "LOW_ZONE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "rsi": 70.66,
+          "rsi_prev1": 40.3,
+          "rsi_prev2": 40.3,
+          "rsi_direction": "CLIMBING",
+          "ema_stack": "MIXED",
+          "atr": 0.000074,
+          "atr_pct": 0.21,
+          "vol_ratio": 0.23,
+          "state": "RANGE",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 44.77,
-          "rsi_prev1": 45.09,
-          "rsi_prev2": 45.09,
-          "rsi_direction": "FALLING",
+          "rsi": 53.48,
+          "rsi_prev1": 46.87,
+          "rsi_prev2": 46.87,
+          "rsi_direction": "CLIMBING",
           "ema_stack": "MIXED",
-          "atr": 0.000331,
-          "atr_pct": 0.95,
-          "vol_ratio": 0.05,
+          "atr": 0.000309,
+          "atr_pct": 0.88,
+          "vol_ratio": 0.02,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 51.95,
-          "rsi_prev1": 52.1,
-          "rsi_prev2": 60.17,
-          "rsi_direction": "FLAT",
-          "ema_stack": "MIXED",
-          "atr": 0.000973,
-          "atr_pct": 2.79,
-          "vol_ratio": 0.01,
+          "rsi": 54.55,
+          "rsi_prev1": 52.63,
+          "rsi_prev2": 52.09,
+          "rsi_direction": "RISING",
+          "ema_stack": "BULLISH",
+          "atr": 0.000998,
+          "atr_pct": 2.83,
+          "vol_ratio": 0,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 42.83,
+          "rsi": 43.62,
           "rsi_prev1": 43.59,
           "rsi_prev2": 39.41,
-          "rsi_direction": "FALLING",
+          "rsi_direction": "FLAT",
           "ema_stack": "BEARISH",
           "atr": 0.003505,
-          "atr_pct": 10.04,
+          "atr_pct": 9.93,
           "vol_ratio": 0.04,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 39.98,
+          "rsi": 40.18,
           "rsi_prev1": 39.35,
           "rsi_prev2": 39.34,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 0.020416,
-          "atr_pct": 58.48,
+          "atr_pct": 57.85,
           "vol_ratio": 0,
-          "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "state": "FAILED_BOTTOM",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
         "pulse": {
-          "badge_name": "BEAR_FORMING",
+          "badge_name": "NEUTRAL",
           "father_state": "RANGE",
-          "son_state": "LOW_ZONE",
+          "son_state": "RANGE",
           "failed_attempts": 0
         },
         "tactical": {
@@ -130,10 +130,10 @@
           "failed_attempts": 0
         },
         "macro": {
-          "badge_name": "BEAR_ALIGNED",
-          "father_state": "CONFIRMED_BEAR",
+          "badge_name": "NEUTRAL",
+          "father_state": "FAILED_BOTTOM",
           "son_state": "RANGE",
-          "failed_attempts": 0
+          "failed_attempts": 1
         }
       }
     },
@@ -142,68 +142,68 @@
       "symbol": "APT",
       "name": "Aptos",
       "image": "https://coin-images.coingecko.com/coins/images/26455/large/Aptos-Network-Symbol-Black-RGB-1x.png",
-      "price": 0.3496,
+      "price": 0.3517,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 37.88,
-          "rsi_prev1": 37.2,
-          "rsi_prev2": 35.9,
-          "rsi_direction": "RISING",
-          "ema_stack": "BEARISH",
-          "atr": 0.000957,
-          "atr_pct": 0.27,
-          "vol_ratio": 0.06,
+          "rsi": 52.6,
+          "rsi_prev1": 46.48,
+          "rsi_prev2": 64.74,
+          "rsi_direction": "CLIMBING",
+          "ema_stack": "MIXED",
+          "atr": 0.001251,
+          "atr_pct": 0.36,
+          "vol_ratio": 0.02,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 41.41,
-          "rsi_prev1": 40.65,
-          "rsi_prev2": 39.17,
-          "rsi_direction": "RISING",
+          "rsi": 48.06,
+          "rsi_prev1": 49.54,
+          "rsi_prev2": 41.11,
+          "rsi_direction": "FALLING",
           "ema_stack": "MIXED",
-          "atr": 0.003108,
-          "atr_pct": 0.89,
-          "vol_ratio": 1.67,
+          "atr": 0.002952,
+          "atr_pct": 0.84,
+          "vol_ratio": 0.94,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 49.26,
-          "rsi_prev1": 48.5,
-          "rsi_prev2": 55.19,
+          "rsi": 51.07,
+          "rsi_prev1": 49.26,
+          "rsi_prev2": 48.51,
           "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 0.007797,
-          "atr_pct": 2.23,
-          "vol_ratio": 0.34,
+          "atr": 0.007616,
+          "atr_pct": 2.17,
+          "vol_ratio": 1.31,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 44.3,
+          "rsi": 44.93,
           "rsi_prev1": 45.58,
           "rsi_prev2": 43.23,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.025896,
-          "atr_pct": 7.41,
-          "vol_ratio": 0.1,
+          "atr": 0.025924,
+          "atr_pct": 7.37,
+          "vol_ratio": 0.16,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 30.39,
+          "rsi": 30.58,
           "rsi_prev1": 30.18,
           "rsi_prev2": 27.81,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 0.12682,
-          "atr_pct": 36.28,
-          "vol_ratio": 0.02,
+          "atr_pct": 36.06,
+          "vol_ratio": 0.03,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -232,81 +232,81 @@
       "symbol": "GENIUS",
       "name": "Genius",
       "image": "https://coin-images.coingecko.com/coins/images/71660/large/genius.png",
-      "price": 0.2125,
+      "price": 0.2051,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 100,
+          "rsi": 0.75,
           "rsi_prev1": 100,
           "rsi_prev2": 100,
-          "rsi_direction": "FLAT",
-          "ema_stack": null,
-          "atr": 0.00175,
-          "atr_pct": 0.82,
-          "vol_ratio": 20,
-          "state": "CONFIRMED_BULL",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "rsi_direction": "DROPPING",
+          "ema_stack": "MIXED",
+          "atr": 0.000711,
+          "atr_pct": 0.35,
+          "vol_ratio": 18.19,
+          "state": "LOW_ZONE",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 74.08,
-          "rsi_prev1": 48.81,
-          "rsi_prev2": 48.81,
-          "rsi_direction": "CLIMBING",
-          "ema_stack": "MIXED",
-          "atr": 0.00381,
-          "atr_pct": 1.79,
-          "vol_ratio": 19.83,
-          "state": "HIGH_ZONE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "rsi": 41.85,
+          "rsi_prev1": 74.11,
+          "rsi_prev2": 74.11,
+          "rsi_direction": "DROPPING",
+          "ema_stack": "BULLISH",
+          "atr": 0.001447,
+          "atr_pct": 0.71,
+          "vol_ratio": 18.19,
+          "state": "EXITING_HIGH",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 52.43,
-          "rsi_prev1": 42.26,
-          "rsi_prev2": 42.26,
-          "rsi_direction": "CLIMBING",
+          "rsi": 48.68,
+          "rsi_prev1": 52.43,
+          "rsi_prev2": 52.43,
+          "rsi_direction": "DROPPING",
           "ema_stack": "BEARISH",
-          "atr": 0.018037,
-          "atr_pct": 8.49,
-          "vol_ratio": 0.67,
-          "state": "EXITING_LOW",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "atr": 0.01316,
+          "atr_pct": 6.42,
+          "vol_ratio": 0.14,
+          "state": "RANGE",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 41.88,
+          "rsi": 39.62,
           "rsi_prev1": 33.67,
           "rsi_prev2": 30,
           "rsi_direction": "CLIMBING",
           "ema_stack": "BEARISH",
-          "atr": 0.034207,
-          "atr_pct": 16.1,
+          "atr": 0.034386,
+          "atr_pct": 16.77,
           "vol_ratio": 0,
           "state": "FAILED_BOTTOM",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 35.66,
+          "rsi": 34.68,
           "rsi_prev1": 30.85,
           "rsi_prev2": 36.55,
           "rsi_direction": "CLIMBING",
           "ema_stack": null,
-          "atr": 0.074951,
-          "atr_pct": 35.27,
+          "atr": 0.07513,
+          "atr_pct": 36.63,
           "vol_ratio": 0,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
         "pulse": {
-          "badge_name": "EARLY_BULL",
-          "father_state": "HIGH_ZONE",
-          "son_state": "CONFIRMED_BULL",
+          "badge_name": "EARLY_BEAR",
+          "father_state": "EXITING_HIGH",
+          "son_state": "LOW_ZONE",
           "failed_attempts": 0
         },
         "tactical": {
-          "badge_name": "BULL_FORMING",
+          "badge_name": "BEAR_FORMING",
           "father_state": "FAILED_BOTTOM",
-          "son_state": "HIGH_ZONE",
+          "son_state": "EXITING_HIGH",
           "failed_attempts": 2
         },
         "macro": {
@@ -322,68 +322,68 @@
       "symbol": "MOVR",
       "name": "Moonriver",
       "image": "https://coin-images.coingecko.com/coins/images/17984/large/Moonriver_MOVR_ICON.png",
-      "price": 0.0887,
+      "price": 0.0873,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 49.61,
-          "rsi_prev1": 46.31,
-          "rsi_prev2": 45.9,
-          "rsi_direction": "CLIMBING",
+          "rsi": 43.86,
+          "rsi_prev1": 45.53,
+          "rsi_prev2": 46.08,
+          "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.00159,
-          "atr_pct": 1.79,
-          "vol_ratio": 0.67,
+          "atr": 0.001251,
+          "atr_pct": 1.43,
+          "vol_ratio": 0.16,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 45.5,
-          "rsi_prev1": 41.35,
-          "rsi_prev2": 42.56,
-          "rsi_direction": "CLIMBING",
+          "rsi": 43.29,
+          "rsi_prev1": 46.87,
+          "rsi_prev2": 43.39,
+          "rsi_direction": "DROPPING",
           "ema_stack": "BEARISH",
-          "atr": 0.004368,
-          "atr_pct": 4.92,
-          "vol_ratio": 0.33,
+          "atr": 0.003816,
+          "atr_pct": 4.37,
+          "vol_ratio": 0.81,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 31.04,
-          "rsi_prev1": 29.96,
-          "rsi_prev2": 29.96,
-          "rsi_direction": "RISING",
+          "rsi": 30.61,
+          "rsi_prev1": 31.67,
+          "rsi_prev2": 30.01,
+          "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.013788,
-          "atr_pct": 15.54,
-          "vol_ratio": 0.11,
+          "atr": 0.013054,
+          "atr_pct": 14.95,
+          "vol_ratio": 0.26,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 17.67,
+          "rsi": 17.62,
           "rsi_prev1": 17.76,
           "rsi_prev2": 18.04,
           "rsi_direction": "FLAT",
           "ema_stack": "BEARISH",
           "atr": 0.077511,
-          "atr_pct": 87.39,
-          "vol_ratio": 0.6,
+          "atr_pct": 88.79,
+          "vol_ratio": 0.7,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 30.74,
+          "rsi": 30.73,
           "rsi_prev1": 30.86,
           "rsi_prev2": 32.24,
           "rsi_direction": "FLAT",
           "ema_stack": "BEARISH",
           "atr": 0.380152,
-          "atr_pct": 428.58,
-          "vol_ratio": 0.99,
+          "atr_pct": 435.45,
+          "vol_ratio": 1.03,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -412,68 +412,68 @@
       "symbol": "XPIN",
       "name": "XPIN Network",
       "image": "https://coin-images.coingecko.com/coins/images/68422/large/xpin.png",
-      "price": 0.0006807,
+      "price": 0.0006728,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 54.31,
-          "rsi_prev1": 50.7,
-          "rsi_prev2": 51.29,
-          "rsi_direction": "CLIMBING",
-          "ema_stack": "BULLISH",
-          "atr": 0.000005,
-          "atr_pct": 0.7,
-          "vol_ratio": 0.33,
+          "rsi": 47.56,
+          "rsi_prev1": 48.8,
+          "rsi_prev2": 46.7,
+          "rsi_direction": "FALLING",
+          "ema_stack": "BEARISH",
+          "atr": 0.000006,
+          "atr_pct": 0.87,
+          "vol_ratio": 0.13,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 51.19,
-          "rsi_prev1": 50.2,
-          "rsi_prev2": 49.46,
-          "rsi_direction": "RISING",
+          "rsi": 48.2,
+          "rsi_prev1": 44.01,
+          "rsi_prev2": 50,
+          "rsi_direction": "CLIMBING",
           "ema_stack": "BEARISH",
-          "atr": 0.000021,
-          "atr_pct": 3.02,
-          "vol_ratio": 0.12,
+          "atr": 0.000018,
+          "atr_pct": 2.64,
+          "vol_ratio": 0.64,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 49.39,
-          "rsi_prev1": 46.86,
-          "rsi_prev2": 49.69,
-          "rsi_direction": "RISING",
+          "rsi": 45.52,
+          "rsi_prev1": 49.27,
+          "rsi_prev2": 46.84,
+          "rsi_direction": "DROPPING",
           "ema_stack": "BEARISH",
-          "atr": 0.000033,
-          "atr_pct": 4.82,
-          "vol_ratio": 0.03,
+          "atr": 0.000032,
+          "atr_pct": 4.7,
+          "vol_ratio": 0.09,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 48.82,
+          "rsi": 47.74,
           "rsi_prev1": 49.61,
           "rsi_prev2": 50.26,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
           "atr": 0.000071,
-          "atr_pct": 10.46,
-          "vol_ratio": 0.05,
+          "atr_pct": 10.58,
+          "vol_ratio": 0.07,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 37.56,
+          "rsi": 37.27,
           "rsi_prev1": 37.94,
           "rsi_prev2": 37.79,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
           "atr": 0.000261,
-          "atr_pct": 38.29,
+          "atr_pct": 38.74,
           "vol_ratio": 0.01,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -502,47 +502,47 @@
       "symbol": "xyz:CXMT",
       "name": "CXMT",
       "image": "https://app.hyperliquid.xyz/coins/xyz%3ACXMT.svg",
-      "price": 5.5239,
+      "price": 5.524,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 47.18,
-          "rsi_prev1": 45.84,
-          "rsi_prev2": 47.23,
-          "rsi_direction": "RISING",
-          "ema_stack": "BEARISH",
-          "atr": 0.007141,
-          "atr_pct": 0.13,
-          "vol_ratio": 0.07,
+          "rsi": 46.09,
+          "rsi_prev1": 50.5,
+          "rsi_prev2": 59.85,
+          "rsi_direction": "DROPPING",
+          "ema_stack": "MIXED",
+          "atr": 0.005809,
+          "atr_pct": 0.11,
+          "vol_ratio": 4.23,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 46.46,
-          "rsi_prev1": 47.19,
-          "rsi_prev2": 48.11,
+          "rsi": 46.76,
+          "rsi_prev1": 49.09,
+          "rsi_prev2": 46.81,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.024398,
-          "atr_pct": 0.44,
-          "vol_ratio": 0,
+          "atr": 0.019957,
+          "atr_pct": 0.36,
+          "vol_ratio": 0.18,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 36.69,
-          "rsi_prev1": 37.14,
-          "rsi_prev2": 37.48,
+          "rsi": 36.67,
+          "rsi_prev1": 36.94,
+          "rsi_prev2": 37.14,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.070243,
-          "atr_pct": 1.27,
-          "vol_ratio": 0.02,
+          "atr": 0.066629,
+          "atr_pct": 1.21,
+          "vol_ratio": 0.04,
           "state": "FAILED_BOTTOM",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 39.52,
+          "rsi": 39.53,
           "rsi_prev1": 40.21,
           "rsi_prev2": 41.17,
           "rsi_direction": "FALLING",
@@ -551,7 +551,7 @@
           "atr_pct": 4.72,
           "vol_ratio": 0.48,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
           "rsi": null,
@@ -563,7 +563,7 @@
           "atr_pct": null,
           "vol_ratio": null,
           "state": "UNSUPPORTED",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -596,19 +596,19 @@
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 36.93,
-          "rsi_prev1": 63.32,
-          "rsi_prev2": 63.32,
+          "rsi": 37.03,
+          "rsi_prev1": 63.54,
+          "rsi_prev2": 63.54,
           "rsi_direction": "DROPPING",
           "ema_stack": "BEARISH",
           "atr": 0.000045,
           "atr_pct": 0.35,
           "vol_ratio": 0.03,
           "state": "EXITING_LOW",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 42.4,
+          "rsi": 42.41,
           "rsi_prev1": 51.42,
           "rsi_prev2": 42.72,
           "rsi_direction": "DROPPING",
@@ -617,7 +617,7 @@
           "atr_pct": 0.95,
           "vol_ratio": 0.03,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
           "rsi": 49.68,
@@ -629,7 +629,7 @@
           "atr_pct": 2.8,
           "vol_ratio": 0,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
           "rsi": 46.67,
@@ -641,7 +641,7 @@
           "atr_pct": 9.06,
           "vol_ratio": 0.02,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
           "rsi": 33.53,
@@ -653,7 +653,7 @@
           "atr_pct": 41.67,
           "vol_ratio": 0,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -682,68 +682,68 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "image": "https://assets.coingecko.com/coins/images/1/small/bitcoin.png",
-      "price": 49306.6,
+      "price": 49839.2,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 41.45,
-          "rsi_prev1": 43.88,
-          "rsi_prev2": 45.67,
+          "rsi": 59.29,
+          "rsi_prev1": 60.99,
+          "rsi_prev2": 58.82,
           "rsi_direction": "FALLING",
-          "ema_stack": "BEARISH",
-          "atr": 202.289488,
-          "atr_pct": 0.41,
-          "vol_ratio": 0.34,
+          "ema_stack": "BULLISH",
+          "atr": 212.190464,
+          "atr_pct": 0.43,
+          "vol_ratio": 0.2,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 50.19,
-          "rsi_prev1": 54.29,
-          "rsi_prev2": 51.75,
-          "rsi_direction": "DROPPING",
+          "rsi": 60.24,
+          "rsi_prev1": 59.62,
+          "rsi_prev2": 50.71,
+          "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 421.016314,
-          "atr_pct": 0.85,
-          "vol_ratio": 0.32,
+          "atr": 415.886405,
+          "atr_pct": 0.83,
+          "vol_ratio": 1.05,
           "state": "EXITING_HIGH",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 60.64,
-          "rsi_prev1": 61.12,
-          "rsi_prev2": 68.79,
-          "rsi_direction": "FALLING",
+          "rsi": 63.6,
+          "rsi_prev1": 61.34,
+          "rsi_prev2": 61.12,
+          "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 984.699197,
-          "atr_pct": 2,
-          "vol_ratio": 0.12,
+          "atr": 985.92374,
+          "atr_pct": 1.98,
+          "vol_ratio": 0.34,
           "state": "FAILED_TOP",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 47.65,
+          "rsi": 49.04,
           "rsi_prev1": 47.14,
           "rsi_prev2": 41.03,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 2800.94438,
-          "atr_pct": 5.68,
-          "vol_ratio": 0.32,
+          "atr_pct": 5.62,
+          "vol_ratio": 0.39,
           "state": "FAILED_BOTTOM",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 32.14,
+          "rsi": 32.82,
           "rsi_prev1": 29,
           "rsi_prev2": 24.94,
           "rsi_direction": "CLIMBING",
           "ema_stack": "BEARISH",
           "atr": 7014.981484,
-          "atr_pct": 14.23,
-          "vol_ratio": 0.15,
+          "atr_pct": 14.08,
+          "vol_ratio": 0.16,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -772,81 +772,81 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "image": "https://assets.coingecko.com/coins/images/279/small/ethereum.png",
-      "price": 1568.71,
+      "price": 1585.79,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 39.88,
-          "rsi_prev1": 40.74,
-          "rsi_prev2": 41.37,
+          "rsi": 56.02,
+          "rsi_prev1": 58.62,
+          "rsi_prev2": 57.98,
           "rsi_direction": "FALLING",
-          "ema_stack": "BEARISH",
-          "atr": 6.293975,
-          "atr_pct": 0.4,
-          "vol_ratio": 0.38,
+          "ema_stack": "BULLISH",
+          "atr": 5.808256,
+          "atr_pct": 0.37,
+          "vol_ratio": 0.16,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 48.2,
-          "rsi_prev1": 52.39,
-          "rsi_prev2": 49.99,
-          "rsi_direction": "DROPPING",
+          "rsi": 57.2,
+          "rsi_prev1": 56.6,
+          "rsi_prev2": 50.46,
+          "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 13.823137,
-          "atr_pct": 0.88,
-          "vol_ratio": 0.3,
-          "state": "FAILED_TOP",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "atr": 12.809889,
+          "atr_pct": 0.81,
+          "vol_ratio": 0.57,
+          "state": "EXITING_HIGH",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 56,
-          "rsi_prev1": 56.67,
-          "rsi_prev2": 64.55,
-          "rsi_direction": "FALLING",
+          "rsi": 58.94,
+          "rsi_prev1": 57.45,
+          "rsi_prev2": 56.66,
+          "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 33.682653,
-          "atr_pct": 2.15,
-          "vol_ratio": 0.18,
+          "atr": 33.150865,
+          "atr_pct": 2.09,
+          "vol_ratio": 0.28,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 51.63,
+          "rsi": 53.04,
           "rsi_prev1": 50.95,
           "rsi_prev2": 47.72,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 95.982053,
-          "atr_pct": 6.12,
-          "vol_ratio": 0.67,
+          "atr_pct": 6.05,
+          "vol_ratio": 0.77,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 37.03,
+          "rsi": 37.61,
           "rsi_prev1": 35.44,
           "rsi_prev2": 29.46,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 253.235043,
-          "atr_pct": 16.14,
-          "vol_ratio": 0.28,
+          "atr_pct": 15.97,
+          "vol_ratio": 0.29,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
         "pulse": {
-          "badge_name": "NEUTRAL",
-          "father_state": "FAILED_TOP",
+          "badge_name": "EARLY_BEAR",
+          "father_state": "EXITING_HIGH",
           "son_state": "RANGE",
           "failed_attempts": 1
         },
         "tactical": {
-          "badge_name": "NEUTRAL",
+          "badge_name": "BEAR_FORMING",
           "father_state": "RANGE",
-          "son_state": "FAILED_TOP",
+          "son_state": "EXITING_HIGH",
           "failed_attempts": 0
         },
         "macro": {
@@ -862,81 +862,81 @@
       "symbol": "SOL",
       "name": "Solana",
       "image": "https://assets.coingecko.com/coins/images/4128/small/solana.png",
-      "price": 60.76,
+      "price": 61.41,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 36.41,
-          "rsi_prev1": 37.71,
-          "rsi_prev2": 39.19,
+          "rsi": 56.09,
+          "rsi_prev1": 59,
+          "rsi_prev2": 57.4,
           "rsi_direction": "FALLING",
-          "ema_stack": "BEARISH",
-          "atr": 0.234878,
-          "atr_pct": 0.39,
+          "ema_stack": "MIXED",
+          "atr": 0.248376,
+          "atr_pct": 0.4,
           "vol_ratio": 0.38,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 43.06,
-          "rsi_prev1": 47.07,
-          "rsi_prev2": 45.61,
-          "rsi_direction": "DROPPING",
-          "ema_stack": "BULLISH",
-          "atr": 0.522636,
-          "atr_pct": 0.86,
-          "vol_ratio": 0.45,
-          "state": "FAILED_TOP",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "rsi": 53.97,
+          "rsi_prev1": 51.59,
+          "rsi_prev2": 45.09,
+          "rsi_direction": "RISING",
+          "ema_stack": "MIXED",
+          "atr": 0.501354,
+          "atr_pct": 0.82,
+          "vol_ratio": 0.76,
+          "state": "EXITING_HIGH",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 54.56,
-          "rsi_prev1": 55.67,
-          "rsi_prev2": 64.28,
-          "rsi_direction": "FALLING",
+          "rsi": 57.73,
+          "rsi_prev1": 55.84,
+          "rsi_prev2": 55.66,
+          "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 1.253645,
-          "atr_pct": 2.06,
-          "vol_ratio": 0.23,
+          "atr": 1.251273,
+          "atr_pct": 2.04,
+          "vol_ratio": 0.27,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 46.96,
+          "rsi": 48.32,
           "rsi_prev1": 48.01,
           "rsi_prev2": 43.31,
-          "rsi_direction": "FALLING",
+          "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 3.770531,
-          "atr_pct": 6.21,
-          "vol_ratio": 0.68,
+          "atr_pct": 6.14,
+          "vol_ratio": 0.76,
           "state": "EXITING_LOW",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 34.94,
+          "rsi": 35.45,
           "rsi_prev1": 33.68,
           "rsi_prev2": 29.55,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 11.472766,
-          "atr_pct": 18.88,
-          "vol_ratio": 0.7,
+          "atr_pct": 18.68,
+          "vol_ratio": 0.73,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
         "pulse": {
-          "badge_name": "NEUTRAL",
-          "father_state": "FAILED_TOP",
+          "badge_name": "EARLY_BEAR",
+          "father_state": "EXITING_HIGH",
           "son_state": "RANGE",
           "failed_attempts": 1
         },
         "tactical": {
-          "badge_name": "EARLY_BULL",
+          "badge_name": "BULL_FORMING",
           "father_state": "EXITING_LOW",
-          "son_state": "FAILED_TOP",
+          "son_state": "EXITING_HIGH",
           "failed_attempts": 0
         },
         "macro": {
@@ -952,81 +952,81 @@
       "symbol": "BNB",
       "name": "BNB",
       "image": "https://assets.coingecko.com/coins/images/825/small/bnb-icon2_2x.png",
-      "price": 463.517,
+      "price": 466.687,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 40.36,
-          "rsi_prev1": 42.46,
-          "rsi_prev2": 44.76,
+          "rsi": 57.51,
+          "rsi_prev1": 58.41,
+          "rsi_prev2": 56.48,
           "rsi_direction": "FALLING",
-          "ema_stack": "BEARISH",
-          "atr": 1.467952,
-          "atr_pct": 0.32,
-          "vol_ratio": 0.64,
+          "ema_stack": "MIXED",
+          "atr": 1.398669,
+          "atr_pct": 0.3,
+          "vol_ratio": 0.04,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 47.37,
-          "rsi_prev1": 51.41,
-          "rsi_prev2": 47.94,
-          "rsi_direction": "DROPPING",
+          "rsi": 55.3,
+          "rsi_prev1": 53.32,
+          "rsi_prev2": 47.58,
+          "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 3.22253,
-          "atr_pct": 0.7,
-          "vol_ratio": 0.82,
-          "state": "FAILED_TOP",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "atr": 3.014967,
+          "atr_pct": 0.65,
+          "vol_ratio": 0.69,
+          "state": "RANGE",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 57.41,
-          "rsi_prev1": 57.73,
-          "rsi_prev2": 64.99,
-          "rsi_direction": "FALLING",
+          "rsi": 60.03,
+          "rsi_prev1": 57.51,
+          "rsi_prev2": 57.72,
+          "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 7.830491,
-          "atr_pct": 1.69,
-          "vol_ratio": 0.42,
+          "atr": 7.767591,
+          "atr_pct": 1.66,
+          "vol_ratio": 0.63,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 44.99,
+          "rsi": 46.23,
           "rsi_prev1": 44.8,
           "rsi_prev2": 40.83,
-          "rsi_direction": "FLAT",
+          "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 23.426652,
-          "atr_pct": 5.05,
-          "vol_ratio": 0.61,
+          "atr_pct": 5.02,
+          "vol_ratio": 0.78,
           "state": "FAILED_BOTTOM",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 31.48,
+          "rsi": 31.98,
           "rsi_prev1": 29.81,
           "rsi_prev2": 26.1,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 62.005123,
-          "atr_pct": 13.38,
-          "vol_ratio": 0.28,
+          "atr_pct": 13.29,
+          "vol_ratio": 0.32,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
         "pulse": {
           "badge_name": "NEUTRAL",
-          "father_state": "FAILED_TOP",
+          "father_state": "RANGE",
           "son_state": "RANGE",
-          "failed_attempts": 1
+          "failed_attempts": 0
         },
         "tactical": {
           "badge_name": "NEUTRAL",
           "father_state": "FAILED_BOTTOM",
-          "son_state": "FAILED_TOP",
+          "son_state": "RANGE",
           "failed_attempts": 1
         },
         "macro": {
@@ -1042,68 +1042,68 @@
       "symbol": "DOGE",
       "name": "Dogecoin",
       "image": "https://assets.coingecko.com/coins/images/5/small/dogecoin.png",
-      "price": 0.04986,
+      "price": 0.0502,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 38.56,
-          "rsi_prev1": 40.04,
-          "rsi_prev2": 39.68,
+          "rsi": 54.04,
+          "rsi_prev1": 56.53,
+          "rsi_prev2": 56.26,
           "rsi_direction": "FALLING",
-          "ema_stack": "BEARISH",
-          "atr": 0.000212,
-          "atr_pct": 0.42,
-          "vol_ratio": 0.2,
+          "ema_stack": "MIXED",
+          "atr": 0.000216,
+          "atr_pct": 0.43,
+          "vol_ratio": 0.09,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 41.43,
-          "rsi_prev1": 44.98,
-          "rsi_prev2": 43.55,
-          "rsi_direction": "DROPPING",
+          "rsi": 49.84,
+          "rsi_prev1": 48.21,
+          "rsi_prev2": 40.61,
+          "rsi_direction": "RISING",
           "ema_stack": "MIXED",
-          "atr": 0.000446,
+          "atr": 0.000445,
           "atr_pct": 0.89,
-          "vol_ratio": 0.6,
+          "vol_ratio": 0.85,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 51.35,
-          "rsi_prev1": 52.19,
-          "rsi_prev2": 57.45,
-          "rsi_direction": "FALLING",
+          "rsi": 53.24,
+          "rsi_prev1": 52.13,
+          "rsi_prev2": 52.19,
+          "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 0.001129,
+          "atr": 0.001136,
           "atr_pct": 2.26,
-          "vol_ratio": 0.38,
+          "vol_ratio": 0.41,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 47.53,
+          "rsi": 48.32,
           "rsi_prev1": 48.68,
           "rsi_prev2": 48.16,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.003192,
-          "atr_pct": 6.4,
-          "vol_ratio": 0.65,
+          "atr": 0.003203,
+          "atr_pct": 6.38,
+          "vol_ratio": 0.76,
           "state": "EXITING_LOW",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 32.39,
+          "rsi": 32.58,
           "rsi_prev1": 32.51,
           "rsi_prev2": 26.58,
           "rsi_direction": "FLAT",
           "ema_stack": "BEARISH",
           "atr": 0.010445,
-          "atr_pct": 20.95,
-          "vol_ratio": 0.36,
+          "atr_pct": 20.81,
+          "vol_ratio": 0.39,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -1132,68 +1132,68 @@
       "symbol": "LINK",
       "name": "Chainlink",
       "image": "https://assets.coingecko.com/coins/images/877/small/chainlink-new-logo.png",
-      "price": 7.7958,
+      "price": 7.902,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 35.38,
-          "rsi_prev1": 35.71,
-          "rsi_prev2": 37.1,
+          "rsi": 59.14,
+          "rsi_prev1": 60.26,
+          "rsi_prev2": 59.2,
           "rsi_direction": "FALLING",
-          "ema_stack": "BEARISH",
-          "atr": 0.033173,
-          "atr_pct": 0.43,
-          "vol_ratio": 0.16,
+          "ema_stack": "MIXED",
+          "atr": 0.031379,
+          "atr_pct": 0.4,
+          "vol_ratio": 0.11,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 39.27,
-          "rsi_prev1": 44.22,
-          "rsi_prev2": 42.34,
-          "rsi_direction": "DROPPING",
+          "rsi": 53.21,
+          "rsi_prev1": 52.45,
+          "rsi_prev2": 42.63,
+          "rsi_direction": "RISING",
           "ema_stack": "MIXED",
-          "atr": 0.068965,
-          "atr_pct": 0.88,
-          "vol_ratio": 0.49,
+          "atr": 0.067431,
+          "atr_pct": 0.85,
+          "vol_ratio": 0.91,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 50.33,
-          "rsi_prev1": 51.91,
-          "rsi_prev2": 59.56,
-          "rsi_direction": "FALLING",
+          "rsi": 54.8,
+          "rsi_prev1": 51.71,
+          "rsi_prev2": 51.91,
+          "rsi_direction": "CLIMBING",
           "ema_stack": "BULLISH",
-          "atr": 0.156637,
-          "atr_pct": 2.01,
-          "vol_ratio": 0.32,
+          "atr": 0.157116,
+          "atr_pct": 1.99,
+          "vol_ratio": 0.57,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 47.45,
+          "rsi": 49.32,
           "rsi_prev1": 49.56,
           "rsi_prev2": 45.59,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.460777,
-          "atr_pct": 5.91,
-          "vol_ratio": 0.72,
+          "atr": 0.46187,
+          "atr_pct": 5.84,
+          "vol_ratio": 0.89,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 38.83,
+          "rsi": 39.5,
           "rsi_prev1": 38.24,
           "rsi_prev2": 33.42,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 1.443418,
-          "atr_pct": 18.52,
-          "vol_ratio": 0.16,
+          "atr_pct": 18.27,
+          "vol_ratio": 0.18,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -1222,75 +1222,75 @@
       "symbol": "AVAX",
       "name": "Avalanche",
       "image": "https://assets.coingecko.com/coins/images/12559/small/Avalanche_Circle_RedWhite_Trans.png",
-      "price": 5.885,
+      "price": 5.893,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 31.83,
-          "rsi_prev1": 32.59,
-          "rsi_prev2": 24.23,
+          "rsi": 46.38,
+          "rsi_prev1": 48.17,
+          "rsi_prev2": 46.74,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.0188,
+          "atr": 0.019115,
           "atr_pct": 0.32,
-          "vol_ratio": 0.45,
-          "state": "FAILED_BOTTOM",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "vol_ratio": 0.05,
+          "state": "RANGE",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 39.42,
-          "rsi_prev1": 37.38,
-          "rsi_prev2": 39.22,
-          "rsi_direction": "RISING",
+          "rsi": 42.36,
+          "rsi_prev1": 44.28,
+          "rsi_prev2": 39.65,
+          "rsi_direction": "FALLING",
           "ema_stack": "MIXED",
-          "atr": 0.044981,
-          "atr_pct": 0.76,
-          "vol_ratio": 0.55,
+          "atr": 0.040686,
+          "atr_pct": 0.69,
+          "vol_ratio": 0.69,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 50.32,
+          "rsi": 50.78,
           "rsi_prev1": 50.6,
-          "rsi_prev2": 58.48,
-          "rsi_direction": "FALLING",
+          "rsi_prev2": 50.6,
+          "rsi_direction": "FLAT",
           "ema_stack": "BULLISH",
-          "atr": 0.111182,
-          "atr_pct": 1.89,
-          "vol_ratio": 0.34,
+          "atr": 0.108316,
+          "atr_pct": 1.84,
+          "vol_ratio": 0.66,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 45.5,
+          "rsi": 45.68,
           "rsi_prev1": 47.66,
           "rsi_prev2": 44.24,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
           "atr": 0.337253,
-          "atr_pct": 5.73,
-          "vol_ratio": 0.78,
+          "atr_pct": 5.72,
+          "vol_ratio": 1.05,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 35.21,
+          "rsi": 35.29,
           "rsi_prev1": 34.88,
           "rsi_prev2": 33.43,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 1.172078,
-          "atr_pct": 19.92,
-          "vol_ratio": 0.22,
+          "atr_pct": 19.89,
+          "vol_ratio": 0.25,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
         "pulse": {
           "badge_name": "NEUTRAL",
           "father_state": "RANGE",
-          "son_state": "FAILED_BOTTOM",
+          "son_state": "RANGE",
           "failed_attempts": 0
         },
         "tactical": {
@@ -1312,68 +1312,68 @@
       "symbol": "DOT",
       "name": "Polkadot",
       "image": "https://assets.coingecko.com/coins/images/12171/small/polkadot.png",
-      "price": 0.5588,
+      "price": 0.5559,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 35.74,
-          "rsi_prev1": 38.28,
-          "rsi_prev2": 39.66,
+          "rsi": 43.04,
+          "rsi_prev1": 45.13,
+          "rsi_prev2": 47.51,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.002996,
-          "atr_pct": 0.54,
-          "vol_ratio": 0.67,
+          "atr": 0.002866,
+          "atr_pct": 0.52,
+          "vol_ratio": 0.11,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 42.67,
-          "rsi_prev1": 47.78,
-          "rsi_prev2": 45.82,
-          "rsi_direction": "DROPPING",
-          "ema_stack": "BULLISH",
-          "atr": 0.00651,
-          "atr_pct": 1.17,
-          "vol_ratio": 0.7,
+          "rsi": 41.65,
+          "rsi_prev1": 44.07,
+          "rsi_prev2": 38.05,
+          "rsi_direction": "FALLING",
+          "ema_stack": "MIXED",
+          "atr": 0.006333,
+          "atr_pct": 1.14,
+          "vol_ratio": 1.05,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 49.45,
-          "rsi_prev1": 50.75,
-          "rsi_prev2": 57.79,
-          "rsi_direction": "FALLING",
-          "ema_stack": "BULLISH",
-          "atr": 0.013881,
-          "atr_pct": 2.48,
-          "vol_ratio": 0.37,
+          "rsi": 48.3,
+          "rsi_prev1": 47.63,
+          "rsi_prev2": 50.75,
+          "rsi_direction": "RISING",
+          "ema_stack": "MIXED",
+          "atr": 0.014036,
+          "atr_pct": 2.52,
+          "vol_ratio": 0.64,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 41.38,
+          "rsi": 40.72,
           "rsi_prev1": 41.28,
           "rsi_prev2": 41.2,
-          "rsi_direction": "FLAT",
+          "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.039117,
-          "atr_pct": 7,
-          "vol_ratio": 0.55,
+          "atr": 0.039453,
+          "atr_pct": 7.1,
+          "vol_ratio": 0.69,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 31.49,
+          "rsi": 31.38,
           "rsi_prev1": 31.45,
           "rsi_prev2": 29.89,
           "rsi_direction": "FLAT",
           "ema_stack": "BEARISH",
           "atr": 0.160717,
-          "atr_pct": 28.76,
-          "vol_ratio": 0.28,
+          "atr_pct": 28.91,
+          "vol_ratio": 0.3,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -1402,59 +1402,59 @@
       "symbol": "PAXG",
       "name": "PAX Gold",
       "image": "https://assets.coingecko.com/coins/images/9519/small/paxg.png",
-      "price": 3614.17,
+      "price": 3618.48,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 51.78,
-          "rsi_prev1": 50.89,
-          "rsi_prev2": 47.13,
-          "rsi_direction": "RISING",
-          "ema_stack": "MIXED",
-          "atr": 3.286725,
-          "atr_pct": 0.09,
-          "vol_ratio": 0.17,
+          "rsi": 66.28,
+          "rsi_prev1": 58.49,
+          "rsi_prev2": 47.53,
+          "rsi_direction": "CLIMBING",
+          "ema_stack": "BULLISH",
+          "atr": 2.762151,
+          "atr_pct": 0.08,
+          "vol_ratio": 0.01,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 52.32,
-          "rsi_prev1": 51.16,
-          "rsi_prev2": 48.02,
-          "rsi_direction": "RISING",
+          "rsi": 59.85,
+          "rsi_prev1": 50.84,
+          "rsi_prev2": 50.82,
+          "rsi_direction": "CLIMBING",
           "ema_stack": "BULLISH",
-          "atr": 7.951856,
-          "atr_pct": 0.22,
-          "vol_ratio": 0.51,
+          "atr": 7.120924,
+          "atr_pct": 0.2,
+          "vol_ratio": 0.24,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 51.66,
-          "rsi_prev1": 50.32,
-          "rsi_prev2": 52.61,
+          "rsi": 53.75,
+          "rsi_prev1": 51.68,
+          "rsi_prev2": 50.31,
           "rsi_direction": "RISING",
           "ema_stack": "MIXED",
-          "atr": 19.125645,
-          "atr_pct": 0.53,
-          "vol_ratio": 0.18,
+          "atr": 18.672448,
+          "atr_pct": 0.52,
+          "vol_ratio": 0.51,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 43.02,
+          "rsi": 43.58,
           "rsi_prev1": 42.96,
           "rsi_prev2": 41.04,
-          "rsi_direction": "FLAT",
+          "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 65.019584,
           "atr_pct": 1.8,
-          "vol_ratio": 0.14,
+          "vol_ratio": 0.17,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 34.42,
+          "rsi": 34.62,
           "rsi_prev1": 33.66,
           "rsi_prev2": 34.82,
           "rsi_direction": "RISING",
@@ -1463,7 +1463,7 @@
           "atr_pct": 5.46,
           "vol_ratio": 0.05,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -1492,68 +1492,68 @@
       "symbol": "ONDO",
       "name": "Ondo",
       "image": "https://assets.coingecko.com/coins/images/26580/small/ONDO.png",
-      "price": 0.15765,
+      "price": 0.15827,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 39.65,
-          "rsi_prev1": 36.96,
-          "rsi_prev2": 33.08,
-          "rsi_direction": "RISING",
-          "ema_stack": "BEARISH",
-          "atr": 0.000911,
-          "atr_pct": 0.58,
-          "vol_ratio": 0.19,
+          "rsi": 50.28,
+          "rsi_prev1": 53.96,
+          "rsi_prev2": 57.46,
+          "rsi_direction": "DROPPING",
+          "ema_stack": "MIXED",
+          "atr": 0.000864,
+          "atr_pct": 0.55,
+          "vol_ratio": 0.02,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 33.34,
-          "rsi_prev1": 33.24,
-          "rsi_prev2": 32.34,
-          "rsi_direction": "FLAT",
-          "ema_stack": "MIXED",
-          "atr": 0.002012,
-          "atr_pct": 1.28,
-          "vol_ratio": 0.78,
+          "rsi": 40.58,
+          "rsi_prev1": 43.36,
+          "rsi_prev2": 35.63,
+          "rsi_direction": "FALLING",
+          "ema_stack": "BEARISH",
+          "atr": 0.0019,
+          "atr_pct": 1.2,
+          "vol_ratio": 0.64,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 38.86,
-          "rsi_prev1": 38.57,
-          "rsi_prev2": 43.25,
+          "rsi": 40,
+          "rsi_prev1": 38.2,
+          "rsi_prev2": 38.56,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
-          "atr": 0.006128,
-          "atr_pct": 3.89,
-          "vol_ratio": 0.21,
+          "atr": 0.005978,
+          "atr_pct": 3.78,
+          "vol_ratio": 0.49,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 27.96,
+          "rsi": 28.09,
           "rsi_prev1": 29.47,
           "rsi_prev2": 27.97,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.019507,
-          "atr_pct": 12.37,
-          "vol_ratio": 0.33,
+          "atr": 0.019525,
+          "atr_pct": 12.34,
+          "vol_ratio": 0.42,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 28.94,
+          "rsi": 28.98,
           "rsi_prev1": 29.22,
           "rsi_prev2": 31.83,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.067737,
-          "atr_pct": 42.97,
+          "atr": 0.067755,
+          "atr_pct": 42.81,
           "vol_ratio": 0.1,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -1582,68 +1582,68 @@
       "symbol": "xyz:AMZN",
       "name": "Amazon",
       "image": "https://app.hyperliquid.xyz/coins/xyz:AMZN.svg",
-      "price": 273.01,
+      "price": 273.42,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 31.85,
-          "rsi_prev1": 32.29,
-          "rsi_prev2": 30.49,
-          "rsi_direction": "FALLING",
-          "ema_stack": "BEARISH",
-          "atr": 0.100878,
+          "rsi": 60.3,
+          "rsi_prev1": 63.5,
+          "rsi_prev2": 71.41,
+          "rsi_direction": "DROPPING",
+          "ema_stack": "MIXED",
+          "atr": 0.114653,
           "atr_pct": 0.04,
-          "vol_ratio": 0.02,
+          "vol_ratio": 1.02,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 37.57,
-          "rsi_prev1": 37.74,
-          "rsi_prev2": 37.48,
-          "rsi_direction": "FLAT",
+          "rsi": 49.51,
+          "rsi_prev1": 51.26,
+          "rsi_prev2": 40.03,
+          "rsi_direction": "FALLING",
           "ema_stack": "MIXED",
-          "atr": 0.346611,
-          "atr_pct": 0.13,
-          "vol_ratio": 0.15,
+          "atr": 0.307113,
+          "atr_pct": 0.11,
+          "vol_ratio": 0.44,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 58.37,
-          "rsi_prev1": 58.37,
-          "rsi_prev2": 63.02,
-          "rsi_direction": "FLAT",
+          "rsi": 60.26,
+          "rsi_prev1": 58.64,
+          "rsi_prev2": 58.37,
+          "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 1.271807,
-          "atr_pct": 0.47,
-          "vol_ratio": 0.03,
-          "state": "EXITING_HIGH",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "atr": 1.223056,
+          "atr_pct": 0.45,
+          "vol_ratio": 0.16,
+          "state": "RANGE",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 65.6,
+          "rsi": 66.31,
           "rsi_prev1": 66.72,
           "rsi_prev2": 66.5,
           "rsi_direction": "FALLING",
           "ema_stack": "BULLISH",
           "atr": 5.649799,
           "atr_pct": 2.07,
-          "vol_ratio": 0.09,
+          "vol_ratio": 0.11,
           "state": "CONFIRMED_BULL",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 57.08,
+          "rsi": 57.27,
           "rsi_prev1": 57.26,
           "rsi_prev2": 48.59,
           "rsi_direction": "FLAT",
           "ema_stack": "BULLISH",
           "atr": 19.261616,
-          "atr_pct": 7.06,
+          "atr_pct": 7.04,
           "vol_ratio": 0.08,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -1672,59 +1672,59 @@
       "symbol": "xyz:AAPL",
       "name": "Apple",
       "image": "https://app.hyperliquid.xyz/coins/xyz:AAPL.svg",
-      "price": 344.59,
+      "price": 344.61,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 43.22,
-          "rsi_prev1": 40.48,
-          "rsi_prev2": 43.6,
-          "rsi_direction": "RISING",
+          "rsi": 43.93,
+          "rsi_prev1": 44.54,
+          "rsi_prev2": 43.82,
+          "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
-          "atr": 0.158804,
-          "atr_pct": 0.05,
-          "vol_ratio": 0.43,
+          "atr": 0.120746,
+          "atr_pct": 0.04,
+          "vol_ratio": 0.04,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 48.85,
-          "rsi_prev1": 48.48,
-          "rsi_prev2": 46.33,
-          "rsi_direction": "RISING",
+          "rsi": 48.83,
+          "rsi_prev1": 49.29,
+          "rsi_prev2": 50.39,
+          "rsi_direction": "FALLING",
           "ema_stack": "MIXED",
-          "atr": 0.414384,
-          "atr_pct": 0.12,
-          "vol_ratio": 0.47,
+          "atr": 0.362652,
+          "atr_pct": 0.11,
+          "vol_ratio": 0.73,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 60.42,
-          "rsi_prev1": 59.85,
-          "rsi_prev2": 65.3,
-          "rsi_direction": "RISING",
+          "rsi": 60.2,
+          "rsi_prev1": 60.98,
+          "rsi_prev2": 59.85,
+          "rsi_direction": "FALLING",
           "ema_stack": "BULLISH",
-          "atr": 1.353912,
-          "atr_pct": 0.39,
-          "vol_ratio": 0.06,
-          "state": "FAILED_TOP",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "atr": 1.298225,
+          "atr_pct": 0.38,
+          "vol_ratio": 0.11,
+          "state": "EXITING_HIGH",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 53.06,
+          "rsi": 53.08,
           "rsi_prev1": 54.27,
           "rsi_prev2": 50.64,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
           "atr": 5.380038,
           "atr_pct": 1.56,
-          "vol_ratio": 0.11,
+          "vol_ratio": 0.13,
           "state": "EXITING_LOW",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 56.7,
+          "rsi": 56.71,
           "rsi_prev1": 55.85,
           "rsi_prev2": 48.66,
           "rsi_direction": "RISING",
@@ -1733,7 +1733,7 @@
           "atr_pct": 4.83,
           "vol_ratio": 0.12,
           "state": "EXITING_HIGH",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -1762,75 +1762,75 @@
       "symbol": "xyz:NVDA",
       "name": "Nvidia",
       "image": "https://app.hyperliquid.xyz/coins/xyz:NVDA.svg",
-      "price": 139.76,
+      "price": 139.9,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 42.44,
-          "rsi_prev1": 43.91,
-          "rsi_prev2": 42.43,
+          "rsi": 47.17,
+          "rsi_prev1": 48.32,
+          "rsi_prev2": 45,
           "rsi_direction": "FALLING",
-          "ema_stack": "BEARISH",
-          "atr": 0.248295,
-          "atr_pct": 0.18,
-          "vol_ratio": 0.15,
-          "state": "EXITING_LOW",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "ema_stack": "MIXED",
+          "atr": 0.193319,
+          "atr_pct": 0.14,
+          "vol_ratio": 0.04,
+          "state": "RANGE",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 42.8,
-          "rsi_prev1": 42.8,
-          "rsi_prev2": 39.9,
-          "rsi_direction": "FLAT",
+          "rsi": 45.45,
+          "rsi_prev1": 49.16,
+          "rsi_prev2": 45.47,
+          "rsi_direction": "DROPPING",
           "ema_stack": "MIXED",
-          "atr": 0.616202,
-          "atr_pct": 0.44,
-          "vol_ratio": 0.19,
+          "atr": 0.537949,
+          "atr_pct": 0.38,
+          "vol_ratio": 0.4,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 52.11,
-          "rsi_prev1": 51.42,
-          "rsi_prev2": 55.74,
+          "rsi": 52.56,
+          "rsi_prev1": 52.32,
+          "rsi_prev2": 51.42,
           "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 1.969685,
-          "atr_pct": 1.41,
-          "vol_ratio": 0.03,
+          "atr": 1.880626,
+          "atr_pct": 1.34,
+          "vol_ratio": 0.04,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 49.75,
+          "rsi": 49.87,
           "rsi_prev1": 50.61,
           "rsi_prev2": 50.69,
           "rsi_direction": "FALLING",
           "ema_stack": "MIXED",
           "atr": 7.672372,
-          "atr_pct": 5.49,
+          "atr_pct": 5.48,
           "vol_ratio": 0.07,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 32.56,
+          "rsi": 32.59,
           "rsi_prev1": 32.83,
           "rsi_prev2": 24.15,
           "rsi_direction": "FALLING",
           "ema_stack": "BEARISH",
           "atr": 19.522521,
-          "atr_pct": 13.97,
+          "atr_pct": 13.95,
           "vol_ratio": 0.1,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
         "pulse": {
-          "badge_name": "BULL_FORMING",
+          "badge_name": "NEUTRAL",
           "father_state": "RANGE",
-          "son_state": "EXITING_LOW",
+          "son_state": "RANGE",
           "failed_attempts": 0
         },
         "tactical": {
@@ -1852,68 +1852,68 @@
       "symbol": "xyz:AMD",
       "name": "AMD",
       "image": "https://app.hyperliquid.xyz/coins/xyz:AMD.svg",
-      "price": 477.24,
+      "price": 477.87,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 45.58,
-          "rsi_prev1": 46.26,
-          "rsi_prev2": 45.12,
-          "rsi_direction": "FALLING",
-          "ema_stack": "BEARISH",
-          "atr": 0.486172,
-          "atr_pct": 0.1,
-          "vol_ratio": 0.08,
-          "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
-        },
-        "1h": {
-          "rsi": 39.83,
-          "rsi_prev1": 37.83,
-          "rsi_prev2": 35.45,
-          "rsi_direction": "RISING",
-          "ema_stack": "BEARISH",
-          "atr": 1.69102,
-          "atr_pct": 0.35,
-          "vol_ratio": 0.06,
-          "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
-        },
-        "4h": {
-          "rsi": 44.13,
-          "rsi_prev1": 43.19,
-          "rsi_prev2": 45.97,
+          "rsi": 51.03,
+          "rsi_prev1": 48.4,
+          "rsi_prev2": 58.11,
           "rsi_direction": "RISING",
           "ema_stack": "MIXED",
-          "atr": 6.665553,
-          "atr_pct": 1.4,
-          "vol_ratio": 0.01,
+          "atr": 0.409974,
+          "atr_pct": 0.09,
+          "vol_ratio": 1.09,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
+        },
+        "1h": {
+          "rsi": 43.53,
+          "rsi_prev1": 44.84,
+          "rsi_prev2": 42.28,
+          "rsi_direction": "FALLING",
+          "ema_stack": "BEARISH",
+          "atr": 1.401309,
+          "atr_pct": 0.29,
+          "vol_ratio": 0.37,
+          "state": "RANGE",
+          "computed_at": "2026-12-25T22:45:50.146Z"
+        },
+        "4h": {
+          "rsi": 44.78,
+          "rsi_prev1": 44.75,
+          "rsi_prev2": 43.19,
+          "rsi_direction": "FLAT",
+          "ema_stack": "MIXED",
+          "atr": 6.321331,
+          "atr_pct": 1.32,
+          "vol_ratio": 0.03,
+          "state": "RANGE",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 52.57,
+          "rsi": 52.73,
           "rsi_prev1": 53.56,
           "rsi_prev2": 55.16,
           "rsi_direction": "FALLING",
           "ema_stack": "MIXED",
           "atr": 26.537061,
-          "atr_pct": 5.56,
+          "atr_pct": 5.55,
           "vol_ratio": 0.07,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 49.4,
+          "rsi": 49.46,
           "rsi_prev1": 50.34,
           "rsi_prev2": 47.77,
           "rsi_direction": "FALLING",
           "ema_stack": "MIXED",
           "atr": 79.624974,
-          "atr_pct": 16.68,
+          "atr_pct": 16.66,
           "vol_ratio": 0.04,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -1946,40 +1946,40 @@
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 73.29,
-          "rsi_prev1": 85.37,
-          "rsi_prev2": 85.37,
-          "rsi_direction": "DROPPING",
+          "rsi": 55.13,
+          "rsi_prev1": 55.13,
+          "rsi_prev2": 63.91,
+          "rsi_direction": "FLAT",
           "ema_stack": "BULLISH",
-          "atr": 0.423499,
+          "atr": 0.22143,
           "atr_pct": 0.01,
-          "vol_ratio": 0.34,
+          "vol_ratio": 0.06,
           "state": "EXITING_HIGH",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 62.4,
-          "rsi_prev1": 63.91,
-          "rsi_prev2": 61.66,
+          "rsi": 61.41,
+          "rsi_prev1": 63.04,
+          "rsi_prev2": 62.81,
           "rsi_direction": "FALLING",
           "ema_stack": "BULLISH",
-          "atr": 2.701553,
-          "atr_pct": 0.07,
-          "vol_ratio": 0.37,
+          "atr": 1.962574,
+          "atr_pct": 0.05,
+          "vol_ratio": 1.22,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 55.09,
-          "rsi_prev1": 54.77,
-          "rsi_prev2": 53.71,
-          "rsi_direction": "RISING",
+          "rsi": 55.04,
+          "rsi_prev1": 55.25,
+          "rsi_prev2": 54.77,
+          "rsi_direction": "FALLING",
           "ema_stack": "MIXED",
-          "atr": 14.556706,
-          "atr_pct": 0.4,
-          "vol_ratio": 0.06,
+          "atr": 13.552657,
+          "atr_pct": 0.37,
+          "vol_ratio": 0.09,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
           "rsi": 44.96,
@@ -1989,9 +1989,9 @@
           "ema_stack": "BEARISH",
           "atr": 67.178008,
           "atr_pct": 1.84,
-          "vol_ratio": 0.09,
+          "vol_ratio": 0.11,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
           "rsi": 36.34,
@@ -2003,7 +2003,7 @@
           "atr_pct": 5.76,
           "vol_ratio": 0.09,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -2032,68 +2032,68 @@
       "symbol": "xyz:BRENTOIL",
       "name": "Brent Oil",
       "image": "https://app.hyperliquid.xyz/coins/xyz:BRENTOIL.svg",
-      "price": 88.16,
+      "price": 88.343,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 54.9,
-          "rsi_prev1": 63.02,
-          "rsi_prev2": 60.41,
-          "rsi_direction": "DROPPING",
+          "rsi": 63.88,
+          "rsi_prev1": 61.15,
+          "rsi_prev2": 60.07,
+          "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 0.042509,
+          "atr": 0.042842,
           "atr_pct": 0.05,
-          "vol_ratio": 1.63,
+          "vol_ratio": 0.96,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 53.41,
-          "rsi_prev1": 53.06,
-          "rsi_prev2": 53.85,
+          "rsi": 60.36,
+          "rsi_prev1": 59.89,
+          "rsi_prev2": 60,
           "rsi_direction": "RISING",
           "ema_stack": "MIXED",
-          "atr": 0.159994,
-          "atr_pct": 0.18,
-          "vol_ratio": 2.15,
+          "atr": 0.141761,
+          "atr_pct": 0.16,
+          "vol_ratio": 0.8,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 48.19,
-          "rsi_prev1": 48.3,
-          "rsi_prev2": 46.71,
-          "rsi_direction": "FLAT",
+          "rsi": 50.46,
+          "rsi_prev1": 48.27,
+          "rsi_prev2": 48.3,
+          "rsi_direction": "RISING",
           "ema_stack": "MIXED",
-          "atr": 0.59955,
-          "atr_pct": 0.68,
-          "vol_ratio": 0.11,
+          "atr": 0.575756,
+          "atr_pct": 0.65,
+          "vol_ratio": 0.34,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 48.57,
+          "rsi": 49.11,
           "rsi_prev1": 48.35,
           "rsi_prev2": 49.04,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
-          "atr": 2.166126,
-          "atr_pct": 2.46,
-          "vol_ratio": 0.06,
+          "atr": 2.179769,
+          "atr_pct": 2.47,
+          "vol_ratio": 0.08,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 47.5,
+          "rsi": 47.64,
           "rsi_prev1": 47.64,
           "rsi_prev2": 44.82,
           "rsi_direction": "FLAT",
           "ema_stack": null,
           "atr": 9.292084,
-          "atr_pct": 10.54,
+          "atr_pct": 10.52,
           "vol_ratio": 0.03,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
@@ -2122,75 +2122,75 @@
       "symbol": "xyz:CL",
       "name": "WTI Crude",
       "image": "https://app.hyperliquid.xyz/coins/xyz:CL.svg",
-      "price": 80.802,
+      "price": 81.067,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 55.41,
-          "rsi_prev1": 55.75,
-          "rsi_prev2": 55.49,
-          "rsi_direction": "FALLING",
+          "rsi": 66.86,
+          "rsi_prev1": 64.32,
+          "rsi_prev2": 64.32,
+          "rsi_direction": "RISING",
           "ema_stack": "BULLISH",
-          "atr": 0.047978,
-          "atr_pct": 0.06,
-          "vol_ratio": 0.86,
-          "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "atr": 0.053804,
+          "atr_pct": 0.07,
+          "vol_ratio": 0.01,
+          "state": "EXITING_HIGH",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1h": {
-          "rsi": 50.75,
-          "rsi_prev1": 50.05,
-          "rsi_prev2": 50.72,
+          "rsi": 61.31,
+          "rsi_prev1": 60.23,
+          "rsi_prev2": 61.16,
           "rsi_direction": "RISING",
           "ema_stack": "MIXED",
-          "atr": 0.168725,
-          "atr_pct": 0.21,
-          "vol_ratio": 0.8,
+          "atr": 0.154604,
+          "atr_pct": 0.19,
+          "vol_ratio": 0.72,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "4h": {
-          "rsi": 45.15,
-          "rsi_prev1": 45.15,
-          "rsi_prev2": 43.77,
-          "rsi_direction": "FLAT",
+          "rsi": 48.72,
+          "rsi_prev1": 45.5,
+          "rsi_prev2": 45.15,
+          "rsi_direction": "CLIMBING",
           "ema_stack": "MIXED",
-          "atr": 0.597581,
-          "atr_pct": 0.74,
-          "vol_ratio": 0.09,
+          "atr": 0.579025,
+          "atr_pct": 0.71,
+          "vol_ratio": 0.66,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 47.69,
+          "rsi": 48.53,
           "rsi_prev1": 47.48,
           "rsi_prev2": 48.71,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
-          "atr": 2.097044,
-          "atr_pct": 2.6,
-          "vol_ratio": 0.12,
+          "atr": 2.11633,
+          "atr_pct": 2.61,
+          "vol_ratio": 0.22,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 46.85,
+          "rsi": 47.06,
           "rsi_prev1": 47.15,
           "rsi_prev2": 44.72,
-          "rsi_direction": "FALLING",
+          "rsi_direction": "FLAT",
           "ema_stack": "MIXED",
           "atr": 8.48604,
-          "atr_pct": 10.5,
+          "atr_pct": 10.47,
           "vol_ratio": 0.03,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
         "pulse": {
-          "badge_name": "NEUTRAL",
+          "badge_name": "BEAR_FORMING",
           "father_state": "RANGE",
-          "son_state": "RANGE",
+          "son_state": "EXITING_HIGH",
           "failed_attempts": 0
         },
         "tactical": {
@@ -2212,75 +2212,75 @@
       "symbol": "xyz:SILVER",
       "name": "Silver",
       "image": "https://app.hyperliquid.xyz/coins/xyz:SILVER.svg",
-      "price": 42.748,
+      "price": 42.716,
       "supported": true,
       "ta": {
         "15m": {
-          "rsi": 59.41,
-          "rsi_prev1": 63.22,
-          "rsi_prev2": 62.17,
-          "rsi_direction": "DROPPING",
-          "ema_stack": "BULLISH",
-          "atr": 0.028275,
-          "atr_pct": 0.07,
-          "vol_ratio": 0.06,
-          "state": "FAILED_TOP",
-          "computed_at": "2026-12-25T17:39:35.958Z"
-        },
-        "1h": {
-          "rsi": 62.32,
-          "rsi_prev1": 67.9,
-          "rsi_prev2": 64.44,
-          "rsi_direction": "DROPPING",
-          "ema_stack": "BULLISH",
-          "atr": 0.09997,
-          "atr_pct": 0.23,
-          "vol_ratio": 0.12,
-          "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
-        },
-        "4h": {
-          "rsi": 58.69,
-          "rsi_prev1": 58.53,
-          "rsi_prev2": 56.92,
+          "rsi": 44.11,
+          "rsi_prev1": 44.11,
+          "rsi_prev2": 44.36,
           "rsi_direction": "FLAT",
           "ema_stack": "MIXED",
-          "atr": 0.382453,
-          "atr_pct": 0.89,
-          "vol_ratio": 0.41,
+          "atr": 0.023087,
+          "atr_pct": 0.05,
+          "vol_ratio": 0,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
+        },
+        "1h": {
+          "rsi": 57.98,
+          "rsi_prev1": 59.59,
+          "rsi_prev2": 59.79,
+          "rsi_direction": "FALLING",
+          "ema_stack": "BULLISH",
+          "atr": 0.083259,
+          "atr_pct": 0.19,
+          "vol_ratio": 0.85,
+          "state": "RANGE",
+          "computed_at": "2026-12-25T22:45:50.146Z"
+        },
+        "4h": {
+          "rsi": 57.75,
+          "rsi_prev1": 59.02,
+          "rsi_prev2": 58.53,
+          "rsi_direction": "FALLING",
+          "ema_stack": "MIXED",
+          "atr": 0.360135,
+          "atr_pct": 0.84,
+          "vol_ratio": 0.17,
+          "state": "RANGE",
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1d": {
-          "rsi": 45.2,
+          "rsi": 45.03,
           "rsi_prev1": 44.53,
           "rsi_prev2": 41.18,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 1.519822,
           "atr_pct": 3.56,
-          "vol_ratio": 0.2,
+          "vol_ratio": 0.25,
           "state": "RANGE",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         },
         "1w": {
-          "rsi": 35.71,
+          "rsi": 35.67,
           "rsi_prev1": 34.6,
           "rsi_prev2": 35.03,
           "rsi_direction": "RISING",
           "ema_stack": "BEARISH",
           "atr": 5.788701,
-          "atr_pct": 13.54,
-          "vol_ratio": 0.09,
+          "atr_pct": 13.55,
+          "vol_ratio": 0.1,
           "state": "CONFIRMED_BEAR",
-          "computed_at": "2026-12-25T17:39:35.958Z"
+          "computed_at": "2026-12-25T22:45:50.146Z"
         }
       },
       "badges": {
         "pulse": {
           "badge_name": "NEUTRAL",
           "father_state": "RANGE",
-          "son_state": "FAILED_TOP",
+          "son_state": "RANGE",
           "failed_attempts": 0
         },
         "tactical": {
